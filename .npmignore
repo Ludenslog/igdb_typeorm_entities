@@ -1,0 +1,9 @@
+entities/
+enums/
+igdb.module.ts
+index.ts
+tsconfig.json
+.gitignore
+.claude/
+*.ts
+!dist/**/*.d.ts

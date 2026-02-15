@@ -1,6 +1,6 @@
 {
   "name": "igdb-typeorm-entities",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "TypeORM entity definitions for the IGDB (Internet Game Database) API. Provides ready-to-use entities, enums, and a NestJS module for storing IGDB data in a relational database.",
   "author": "Berk Orenbasi",
   "license": "MIT",
@@ -16,19 +16,19 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/berkorenbasi/igdb-typeorm-entities.git"
+    "url": "git+https://github.com/Ludenslog/igdb_typeorm_entities.git"
   },
   "bugs": {
-    "url": "https://github.com/berkorenbasi/igdb-typeorm-entities/issues"
+    "url": "https://github.com/Ludenslog/igdb_typeorm_entities/issues"
   },
-  "homepage": "https://github.com/berkorenbasi/igdb-typeorm-entities#readme",
+  "homepage": "https://github.com/Ludenslog/igdb_typeorm_entities#readme",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "./node_modules/.bin/tsc",
     "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
